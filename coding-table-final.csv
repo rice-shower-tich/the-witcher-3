@@ -1,0 +1,143 @@
+﻿rec_no,verdict,lang,hours,hours_missing,year,dim_narrative,dim_combat,dim_world,dim_system,dim_audio,dim_other,reason_positive,reason_negative,need,severity,credibility,sarcasm,quote,note,group,dup
+R001,positive,zh,454.4,FALSE,2017,NA,1,1,2,NA,1,加点流派、装备买卖、任务顺序等系统深度足，DLC免费，内容量大,前期缺技能装备时正面硬砍较痛苦，高难度下部分怪物恶心,新手需要成体系的流派、任务顺序与买卖指引,low,high,FALSE,只是开始的时候没技能没装备正面硬刚用剑砍会比较痛苦,长篇攻略型，系统维度信息密集,A_好评,FALSE
+R002,positive,zh,86.6,FALSE,2021,NA,NA,NA,NA,NA,NA,昆特牌小游戏令人沉迷,无,无法确定,none,low,FALSE,来一句昆特牌吗？,纯梗短评，无实质评价,A_好评,FALSE
+R003,positive,zh,72.5,FALSE,2022,NA,NA,NA,NA,NA,1,打折时本体加两个DLC仅三十多元，性价比高,无,希望商店更清楚标示含DLC合集的优惠,none,low,FALSE,我单知道巫师3打折很便宜，二十多，我不知道加两个DLC才三十多,自嘲式好评，仅涉性价比,A_好评,FALSE
+R004,positive,zh,117.1,FALSE,2022,-1,NA,NA,NA,NA,NA,无,任务链层层套娃，找人流程冗长,希望减少无意义的跑腿任务链,mid,low,FALSE,你得知c知道b的线索，然后你去找c问线索，c要你找到d才会告诉你线索,推荐但吐槽任务设计套娃,A_好评,FALSE
+R005,positive,zh,219.6,FALSE,2021,NA,NA,NA,NA,NA,NA,昆特牌小游戏令人沉迷,无,无法确定,none,low,FALSE,来局昆特牌吗？,纯梗短评，无实质评价,A_好评,FALSE
+R006,positive,en,365.4,FALSE,2018,NA,NA,NA,NA,NA,NA,致谢国内汉化补丁作者翻译准确、更新快,无,无法确定,none,mid,FALSE,他的补丁优秀，更新速度快，翻译准确,缅怀汉化作者，未评价游戏本体,A_好评,FALSE
+R007,positive,zh,282.7,FALSE,2020,2,1,1,NA,1,2,剧情与选择带来的无力感、支线信件故事与音乐氛围动人,无,无法确定,none,mid,FALSE,它的难在于选择，在于无能为力。,情感与叙事主导,A_好评,FALSE
+R008,positive,en,174,FALSE,2020,1,NA,1,0,NA,NA,风景与剧情值得体验，并提供控制台代码方便使用,无,希望有便捷方式跳过刷装备与跑图，直接体验风景剧情,none,high,FALSE,只想看看风景和剧情的朋友可以开控制台,控制台教程，系统维度中性,A_好评,FALSE
+R009,positive,zh,120.7,FALSE,2023,1,0,1,2,1,1,新人指引详尽：版本购买、按键与防晕设置、地图任务与属性机制,前期猎魔委托费时难打，光追易引发闪退闪屏,新手需要系统的入门设置与机制说明,low,high,FALSE,只买本体会很亏，后续补会多花钱,长篇新人攻略，系统与视听信息密集,A_好评,FALSE
+R010,positive,zh,112.3,FALSE,2022,NA,NA,NA,NA,NA,NA,昆特牌小游戏令人沉迷,无,无法确定,none,low,FALSE,想来局昆特牌吗,纯梗短评，无实质评价,A_好评,FALSE
+R011,positive,zh,164.9,FALSE,2021,NA,NA,NA,NA,NA,NA,无,无,无法确定,none,low,FALSE,家人们我看到魅魔在诱惑别人我直接拿剑上去把她干死了，我做得对吗？,纯玩梗短评,A_好评,FALSE
+R012,positive,zh,66,FALSE,2020,2,NA,1,NA,NA,1,任务设计层层递进、支线故事完整，选择无完美结局,无,无法确定,none,mid,FALSE,这就是巫师3游戏中的一个狩魔猎人委托任务，连支线任务都算不上,以任务实例论证剧情深度,A_好评,FALSE
+R013,positive,zh,798.9,FALSE,2020,2,NA,NA,NA,NA,2,石之心剧情与人物塑造深刻，情感冲击强烈,无,无法确定,none,mid,FALSE,这已經不是游戏，这是艺术和观者的奇妙的共鸣。,情感与叙事主导，其余未涉及,A_好评,FALSE
+R014,positive,zh,183.4,FALSE,2021,2,1,NA,NA,1,2,画面音乐佳、剧情精彩、体验完美、价格良心、可玩百小时以上,存在少量Bug,无法确定,low,mid,FALSE,✓ 95-100分(这游戏牛逼！),模板打分型好评，维度依勾选项,A_好评,FALSE
+R015,positive,zh,70.5,FALSE,2021,NA,NA,NA,NA,NA,NA,昆特牌小游戏令人沉迷,无,无法确定,none,low,FALSE,来局昆特牌吗？,纯梗短评，无实质评价,A_好评,TRUE
+R016,positive,zh,375.7,FALSE,2020,1,NA,1,NA,NA,2,本篇与两个DLC内容量巨大、体验完整，收尾令人动容,无,无法确定,none,mid,FALSE,本篇就已经良心到炸裂，2个高质量dlc玩过的人都懂,侧重内容体量与通关后情感,A_好评,FALSE
+R017,positive,zh,393.6,FALSE,2021,1,-1,1,-1,NA,2,世界代入感强，支线与事件丰富，能自由做猎魔人,前期引导不足，技能加点与套装不明白，容易打不过怪,新手需要更清晰的技能加点与装备引导,low,mid,FALSE,我在这游戏一开始最大的乐趣就是爬土坡,推荐但指出前期引导与战斗门槛,A_好评,FALSE
+R018,positive,zh,481.5,FALSE,2020,1,NA,NA,NA,1,2,47元含本体与两DLC、300小时剧情、优化好，性价比极高,无,无法确定,none,mid,FALSE,47元，本体+两个DLC，300+小时的史诗级剧情,为游戏辩护，主打性价比与内容量,A_好评,FALSE
+R019,positive,zh,905.7,FALSE,2018,NA,NA,NA,NA,NA,1,长期打折且价格便宜,无,无法确定,none,low,FALSE,每次打折都有你的份，而且还这么便宜,短评玩梗，仅涉价格,A_好评,FALSE
+R020,positive,zh,215.2,FALSE,2021,NA,NA,NA,NA,NA,NA,无,无,无法确定,none,low,FALSE,外面女术士水太深，你把握不住，让叔来。,纯梗短评,A_好评,FALSE
+R021,positive,zh,224.7,FALSE,2015,2,1,1,NA,1,2,剧情忠于原著、选择有代入感，BGM与厂商诚意俱佳,无,无法确定,none,high,FALSE,巫师3狂猎让我找到了一种难以名状的感动，一种无法抗拒的代入感！,长评，叙事与整体体验为主,A_好评,FALSE
+R022,positive,zh,59.7,FALSE,2021,NA,NA,NA,NA,NA,1,价格远低于同类游戏，性价比高,无,无法确定,none,low,FALSE,为什么其他游戏能比巫师三贵,一句话好评，仅涉价格,A_好评,FALSE
+R023,positive,zh,207.2,FALSE,2020,2,1,NA,NA,1,2,画面赏心悦目、音乐感动、剧情如第二人生、几乎无Bug、价格良心,无,无法确定,none,mid,FALSE,✓ 100-100+分(完全超出预定水准，无论从哪方面看都是精品),模板打分型好评,A_好评,FALSE
+R024,positive,zh,3.1,FALSE,2026,NA,NA,NA,NA,NA,2,免费次世代重置且包含全部DLC，做法良心,无,无法确定,none,mid,TRUE,你怎么直接上来就免费重置还带全部DLC啊,反讽业内收费套路，实为赞扬,A_好评,FALSE
+R025,positive,zh,272.4,FALSE,2017,2,NA,1,NA,1,2,剧情选择与人物情感真实，DLC免费无DRM，厂商良心,无,无法确定,none,mid,FALSE,它是鲜活的，我更愿意称之为一段人生,长评，情感与厂商良心主导,A_好评,FALSE
+R026,positive,zh,169.9,FALSE,2017,NA,NA,NA,NA,NA,1,年度版仅63元，性价比冲击消费观,无,无法确定,none,mid,FALSE,《巫师3》年度版都只卖我63，你们这些游戏凭什么卖这么贵？,短评，仅涉价格,A_好评,FALSE
+R027,positive,zh,105.6,FALSE,2024,NA,NA,NA,NA,-1,NA,无,运行游戏会导致宿舍空调断电，存在功耗或兼容问题,希望降低整机功耗或优化运行负载,mid,high,FALSE,这个游戏和我们宿舍空调会冲突 一打开游戏空调就会断电,仅提功耗兼容问题，玩梗式好评,A_好评,FALSE
+R028,positive,zh,165,FALSE,2020,2,NA,2,NA,1,1,世界观宏大、威伦氛围渲染到位、镜头与剧情设计顶级,画质在15年只能算中规中矩,无法确定,low,high,FALSE,在这个所有艺术形式都逐渐趋于快节奏的浮躁时代，这种慢热且优秀的作品简直就是一股清流。,长评，叙事与氛围为主，画质略保留,A_好评,FALSE
+R029,positive,zh,182.4,FALSE,2023,NA,NA,NA,NA,NA,NA,昆特牌小游戏令人沉迷,无,无法确定,none,low,FALSE,来局昆特牌吗？,纯梗短评，无实质评价,A_好评,TRUE
+R030,positive,zh,109.5,FALSE,2018,NA,NA,NA,NA,NA,2,游戏不加密、厂商良心，玩家主动入正,无,无法确定,none,low,TRUE,游戏也不加密，害得我赶紧买了正版，防止他们倒闭,反话式夸奖，实为赞无DRM,A_好评,FALSE
+R031,positive,zh,156.5,FALSE,2017,2,NA,1,NA,NA,1,血与酒主线醇厚、两难选择设计出色，人物立体,无,无法确定,none,high,FALSE,数个小时的主线剧情却似美丽的陶森特公国的特产-葡萄酒般醇厚甜美，令人回味。,DLC剧情长评，叙事维度突出,A_好评,FALSE
+R032,positive,zh,140.3,FALSE,2021,2,NA,1,NA,NA,2,支线丰富、世界观细节多，剧情收束后情感余韵强,主线打完会失去游玩动力，后期内容衔接不足,希望主线结束后仍有可持续内容或后日谈,low,mid,FALSE,一旦打完所有主线，就没有了玩这个游戏的动力,以别急着推主线表达内容厚,A_好评,FALSE
+R033,positive,zh,1042.1,FALSE,2020,1,NA,NA,NA,1,2,多结局与高重玩价值，625小时全成就，次世代中配体验佳,后期有些玩腻,无法确定,low,high,FALSE,625小时全成就封盘纪念,成就党长时数，重玩价值突出,A_好评,FALSE
+R034,positive,zh,150.7,FALSE,2022,NA,NA,NA,NA,0,NA,提供切换简体中文以获得中文语音的方法,无,玩家需要明确的中文语音开启方式,none,high,FALSE,没有中文语音，请游戏库中点击游戏右键属性，语言中选择简体中文,纯提示型好评，无质量评价,A_好评,FALSE
+R035,positive,zh,2.9,FALSE,2026,NA,NA,NA,NA,NA,1,库中游戏自动获得免费DLC，做法良心,无,无法确定,none,low,FALSE,库里面有一款放在那里自动长出dlc的游戏,玩梗短评，仅涉免费DLC,A_好评,FALSE
+R036,positive,zh,527.4,FALSE,2019,2,0,1,2,1,2,画质配乐剧情代入与世界观出色，系统丰富、优化好,配方与装备属性较复杂，需攻略辅助,需要成体系的新手设置、任务与装备指引,low,high,FALSE,游戏凭借很高的画质，丰富的游戏系统，超高的可玩性，精美的配乐,超长攻略型，系统与叙事俱赞,A_好评,FALSE
+R037,positive,zh,163.7,FALSE,2020,NA,NA,NA,NA,NA,1,通关后情感余韵强烈,无,无法确定,none,low,FALSE,将巫师3通关，就能体会到空虚寂寞的感觉。,短评，情感体验,A_好评,FALSE
+R038,positive,zh,5.5,FALSE,2017,NA,NA,NA,NA,NA,2,年度版158元含16个DLC与两大资料片，无DRM，厂商良心,无,无法确定,none,mid,FALSE,以158元的白菜价贩卖着内含16个内容DLC的游戏本体以及《石之心》《血与酒》两大资料片的业界良心,转载文，聚焦厂商良心与性价比,A_好评,FALSE
+R039,positive,zh,161.3,FALSE,2021,NA,NA,NA,0,NA,1,游戏体验值得完整保留，建议不要使用控制台,无,无法确定,none,low,FALSE,刚玩的小朋友别开控制台，千万别开，会失去游戏体验的,劝退控制台型好评,A_好评,FALSE
+R040,positive,zh,109.3,FALSE,2020,NA,NA,NA,NA,NA,NA,无,无,无法确定,none,low,FALSE,你有没有见过一个女人，中等身高，黑色长发，我知道听起来有些奇怪，她身上有丁香和醋栗的味道。,仅摘录台词，无评价,A_好评,FALSE
+R041,positive,zh,166.2,FALSE,2022,NA,NA,NA,NA,NA,1,以价格换算调侃性价比极高，觉得血赚,无,无法确定,none,low,FALSE,当成298买的巫师三，43买的2077，一下子就感觉血赚了,以价格玩笑表达性价比,A_好评,FALSE
+R042,positive,zh,105.1,FALSE,2023,NA,NA,NA,-1,NA,1,后期内容量大，能连续玩上百小时,前两小时难上手，容易搁一年才回来,需要更平滑的前期节奏与入门引导,low,mid,FALSE,玩巫师三只会有两个阶段，第一次打开玩2小时，隔一年再打开玩100小时,前期劝退但后期沉迷,A_好评,FALSE
+R043,positive,zh,84.1,FALSE,2022,-1,NA,NA,NA,NA,NA,无,开头泡澡镜头尺度大，家庭场合很尴尬,无法确定,low,low,FALSE,开头泡澡镜头直接社死,调侃开头镜头，非质量批评,A_好评,FALSE
+R044,positive,zh,215.1,FALSE,2017,1,NA,NA,NA,NA,2,63元价格便宜，可扮演的身份与玩法内容极丰富,无,无法确定,none,mid,FALSE,只要63 ！只要63！,叫卖式玩梗，安利价格与内容量,A_好评,FALSE
+R045,positive,zh,184.9,FALSE,2019,2,NA,NA,1,NA,1,故事精彩，昆特牌好玩，主线支线资料片内容完整,无,无法确定,none,high,FALSE,巫师三，故事精彩，很好玩。,以打油诗复述全流程，重剧情与昆特,A_好评,FALSE
+R046,positive,zh,1093.9,FALSE,2020,2,NA,NA,NA,NA,2,男爵支线人物塑造与情感冲击极强，选择后果真实,无,无法确定,none,high,FALSE,还是看到了男爵上吊在庭院中的身影，那时刚好是黄昏,长文情感体验，叙事给+2,A_好评,FALSE
+R047,positive,zh,873.3,FALSE,2021,2,NA,2,NA,NA,1,世界与地区塑造、抉择与人物情感、昆特牌,无,无法确定,none,mid,FALSE,我有两把宝剑，还有一匹瘦马叫做萝卜,抒情诗体，重世界与抉择体验,A_好评,FALSE
+R048,positive,zh,281.3,FALSE,2020,2,NA,1,NA,NA,1,角色与世界沉浸感强，资料片内容令人留念,无,无法确定,none,low,FALSE,这方圆二百里的怪物基本都被我杀光了,以角色书信体表达沉浸与不舍,A_好评,FALSE
+R049,positive,zh,118.9,FALSE,2022,NA,NA,NA,NA,NA,2,在疲惫的成年生活里带来慰藉与陪伴,无,无法确定,none,low,FALSE,一款好的游戏真的可谓久旱甘霖 雪中送炭,生活随笔式好评，无具体维度信息,A_好评,FALSE
+R050,positive,zh,317.3,FALSE,2024,2,-1,1,-1,1,2,支线与NPC生动、昆特牌上头、画面与内容量大,新手期劝退，低空坠落即死，前期易搁置,新手期需要更友好的引导与更合理的坠落伤害判定,mid,high,FALSE,原来游戏的支线可以做的这么有趣啊，npc也不像是冷冰冰的发送奖励的程序,推荐但新手引导与坠落伤害扣分,A_好评,FALSE
+R051,positive,zh,13.9,FALSE,2021,NA,NA,NA,NA,NA,-1,无,刚买一周就打到27元，价格落差大,希望短期降价有价格保护或补偿,low,mid,FALSE,127买的，买了不到一星期打折27块，我是大傻逼,推荐状态但抱怨刚买就降价,A_好评,FALSE
+R052,positive,zh,88.6,FALSE,2021,NA,NA,NA,NA,NA,2,整体神作，比2077更能确认其地位,无,无法确定,none,low,FALSE,这是一款神作，当赛博朋克2077发售后更加确定了它的神作地位。,短评，仅整体定性无细节,A_好评,FALSE
+R053,positive,zh,203.1,FALSE,2020,2,NA,2,NA,NA,2,地区与世界沉浸、角色情感、完整冒险体验,无,无法确定,none,mid,FALSE,我感觉我做了一场关于猎魔人的冒险梦,抒情式通关感言，重叙事与世界,A_好评,FALSE
+R054,positive,zh,16.9,FALSE,2021,NA,-1,NA,NA,NA,NA,无,坠落伤害苛刻，约五米高度即摔死,希望调整坠落伤害判定,low,low,TRUE,感谢杰洛特让我明白了死亡的高度仅仅只有5米，那时在学校翻墙去网吧没摔死还真是万幸。,反讽感谢，吐槽坠落即死,A_好评,FALSE
+R055,positive,zh,245.4,FALSE,2017,NA,NA,NA,NA,NA,1,昆特牌有趣到能化解NPC敌意,无,无法确定,none,low,FALSE,"杰洛特：""来局昆特牌吗？(〜￣△￣)〜""",昆特牌梗，无具体评价,A_好评,FALSE
+R056,positive,zh,184.9,FALSE,2020,1,NA,NA,NA,NA,2,昆特牌极优秀，附带的RPG元素也有意思,无,无法确定,none,mid,FALSE,非常优秀的卡牌游戏，附带的RPG元素也很有意思,以卡牌游戏调侃，赞昆特与RPG,A_好评,FALSE
+R057,positive,zh,111.4,FALSE,2022,2,-2,2,-1,2,2,剧情沉浸与角色情感、地区音乐与世界塑造、内容体量,前期战斗手感差且技能机制缺乏引导,新手期需要更清晰的战斗与技能引导与更友好的前期数值,mid,high,FALSE,前期极度劝退（攻击低，战斗回血慢，后来才知道点一个技能 能长时间持续回血）,推荐状态下仍对战斗给-2,A_好评,FALSE
+R058,positive,zh,14.2,FALSE,2020,2,NA,1,NA,1,2,多结局与选择分量、角色情感、音乐与画面,无,无法确定,none,high,FALSE,那一刻，我终于明白游戏为什么会叫作第九艺术。,14小时却称二周目通关，时长疑异常,A_好评,FALSE
+R059,positive,zh,581.3,FALSE,2021,2,NA,1,NA,1,1,情感线（希里与叶奈法）与地区氛围、配乐,无,无法确定,none,mid,FALSE,印象最深的感情，不仅仅是与希里的父女亲情，还有同叶奈法的难分难舍,诗意与歌词，重情感与音乐,A_好评,FALSE
+R060,positive,zh,56.3,FALSE,2021,NA,NA,NA,NA,NA,1,昆特牌令人沉迷到荒废正事,无,无法确定,none,low,FALSE,胡适之啊胡适之！你怎么能如此堕落！,打牌梗，仅体现昆特沉迷,A_好评,FALSE
+R061,positive,zh,165.2,FALSE,2019,NA,-1,NA,NA,NA,2,整体优秀值得安利，后期战斗爽快,前10级打得很艰难，二楼摔下即死,希望前期难度更友好、坠落伤害更合理,low,mid,FALSE,绝世好游戏真的，玩了60个小时诚信安利！,推荐却吐槽前期难与坠落即死,A_好评,FALSE
+R062,positive,zh,178.3,FALSE,2023,NA,NA,NA,NA,NA,2,奖项与口碑背书，称其为RPG史诗巅峰,无,无法确定,none,mid,FALSE,呈现在你面前的是200+年度奖项、800+游戏奖项获得者,宣传式短评，无个人体验细节,A_好评,FALSE
+R063,positive,zh,341.9,FALSE,2019,NA,NA,NA,NA,NA,2,极高评价，视为生活动力,无,无法确定,none,low,FALSE,我每天努力地活着，就是为了能够玩到像巫师3这种游戏,情绪化神作评价，无具体维度,A_好评,FALSE
+R064,positive,zh,24.8,FALSE,2019,NA,NA,NA,NA,NA,NA,无,无,无法确定,none,low,FALSE,在诺威格瑞拿着叶奈法帮我做担保的钱去妓院嫖娼。不愧是我,纯玩梗，无评价信息,A_好评,FALSE
+R065,positive,zh,11.8,FALSE,2021,NA,1,1,2,-1,1,系统内容丰富，装备技能昆特探索都有可操作技巧,昆特牌对手无记录，错过很难补,希望增加昆特牌对手与收集进度记录,low,high,FALSE,如果错过了再回去找会非常难，因为游戏不会给你标谁打过谁没打过,新手攻略型，系统信息量大,A_好评,FALSE
+R066,positive,zh,229.3,FALSE,2023,2,NA,2,NA,NA,1,主线人物与地区叙事完整、世界塑造强,无,无法确定,none,high,FALSE,他是这片大陆最伟大的猎魔人,长诗与剧情复述，重叙事与世界,A_好评,FALSE
+R067,positive,en,0.2,FALSE,2021,NA,NA,NA,0,NA,NA,无,无,卡关或卡任务时需要自行调节难度的手段,none,high,FALSE,这里只提供给：过不去关卡、角色、生活、任务、战斗等方面遇到问题瓶颈做不下去的朋友们,控制台代码攻略，无游戏评价,A_好评,FALSE
+R068,positive,zh,244.3,FALSE,2018,2,NA,1,NA,NA,1,世界与人物情感体验深刻,无,无法确定,none,mid,FALSE,我见过世间百态人情冷暖，却依然固执的相信人性的真。,排比抒情，重世界与人物情感,A_好评,FALSE
+R069,positive,zh,184.6,FALSE,2019,NA,NA,NA,NA,NA,2,整体达到史诗级水准,无,无法确定,none,low,FALSE,当得起【一部史诗】的评价。,仅整体定性评价,A_好评,FALSE
+R070,positive,zh,111.9,FALSE,2021,2,NA,NA,NA,NA,1,角色对话与选择引发真实情感投入,无,无法确定,none,mid,FALSE,明明只有是和不是两个选项，屏幕外的我却迟疑了很久,以对话瞬间表达叙事沉浸,A_好评,FALSE
+R071,positive,en,NA,TRUE,2021,2,NA,1,NA,NA,2,沉浸感与角色塑造、支线有趣、3美元含DLC性价比极高,无,无法确定,none,mid,FALSE,suddenly I can't wait to get myself home after work,英文长评，重沉浸与性价比,A_好评,FALSE
+R072,positive,en,NA,TRUE,2020,NA,NA,NA,NA,NA,2,体验极佳，令人想重置记忆重玩,无,无法确定,none,low,FALSE,we'll never get to experience it for the first time again,短评，用最糟句式夸游戏,A_好评,FALSE
+R073,positive,en,NA,TRUE,2026,NA,NA,1,NA,NA,2,昆特牌好玩且附带大量免费开放世界RPG内容,无,无法确定,none,low,FALSE,It's incredible that a card game includes a completely free open-world RPG,昆特牌梗式短评，赞内容量,A_好评,FALSE
+R074,positive,en,NA,TRUE,2022,NA,NA,NA,NA,NA,1,极度吸引人，能连续两周沉浸其中,无,无法确定,none,low,FALSE,started to value me more because they haven't seen me for 2 weeks,以失踪两周调侃沉迷度,A_好评,FALSE
+R075,positive,en,NA,TRUE,2024,NA,NA,NA,NA,NA,2,体验极佳，让人想失忆重玩,无,无法确定,none,low,FALSE,I wish I could erase my memory of this game and play it again,短评，表达重玩渴望,A_好评,FALSE
+R076,positive,en,NA,TRUE,2017,2,NA,NA,NA,2,2,剧情感人到心碎、配音顶级、支线质量高,无,无法确定,none,mid,FALSE,The Voice acting is one of the greatest i've ever heard,英文好评，称除剧情配音外无缺点,A_好评,FALSE
+R077,positive,en,NA,TRUE,2026,NA,NA,NA,NA,0,NA,提供切换原版与次世代版本的方法，澄清CDPR未删内容,无,需要能自由选择原版或次世代版本的清晰指引,none,high,FALSE,"CDPR didn't take anything away, you just need to manually pick the version",版本切换教程，非评价性评论,A_好评,FALSE
+R078,positive,en,NA,TRUE,2017,2,NA,2,0,2,2,剧情人物、5个超大开放世界区域、配音与配乐、无微交易,唯一缺点是缺少 NG++,无法确定,low,mid,FALSE,I have never played a game quite like The Witcher 3.,清单式好评，唯一缺点是缺NG++,A_好评,FALSE
+R079,positive,en,NA,TRUE,2025,2,NA,1,NA,NA,2,沉浸感与角色塑造、支线有趣、3美元含DLC性价比极高,无,无法确定,none,mid,FALSE,suddenly I can't wait to get myself home after work,与R071文本几乎完全相同,A_好评,TRUE
+R080,positive,en,NA,TRUE,2026,2,NA,2,NA,1,2,世界最丰富、任务与人物弧光出色、DLC量大、免费次世代更新,无,无法确定,none,mid,FALSE,I don't think I've ever had 4.99$ go this far in my life,强调性价比与免费次世代更新,A_好评,FALSE
+R081,positive,en,NA,TRUE,2017,0,NA,NA,NA,2,1,画面写实震撼、细节用心，老年玩家也能重获体验感,剧情只算勉强满意,希望有更多面向老年玩家的同类作品,low,mid,FALSE,"The visual aspects of the game were superb, realistic",推荐但剧情仅勉强满意,A_好评,FALSE
+R082,positive,en,NA,TRUE,2019,2,NA,1,NA,2,2,剧情叙事、画面氛围、配音配乐与内容体量顶级，打折后性价比极高,存在少量小缺点与BUG,希望进一步优化画面性能并修复小BUG,low,high,FALSE,"The storytelling, the graphics, the atmosphere, the voice actors",9.8/10，168.5小时通关含DLC,A_好评,FALSE
+R083,positive,en,NA,TRUE,2022,NA,NA,NA,NA,NA,NA,无,无,无法确定,none,low,FALSE,I threw the baby into the oven.,纯梗，引用任务情节，无评价信息,A_好评,FALSE
+R084,positive,en,NA,TRUE,2018,NA,NA,NA,NA,NA,2,通关后强烈空虚感，情感投入极深,无,无法确定,none,low,FALSE,The only bad thing about this game is the emptiness you feel after finishing it.,以唯一缺点反衬好评,A_好评,FALSE
+R085,positive,en,NA,TRUE,2021,2,NA,1,NA,NA,2,久违的游戏热情，角色与故事带来强烈沉浸与情感共鸣，3美元含DLC极超值,无,希望有更多角色难忘、剧情能沉浸投入的作品,none,mid,FALSE,And then I play Witcher 3. And suddenly I can't wait to get myself home,与R088/R093/R100同文，疑似复制,A_好评,TRUE
+R086,positive,en,NA,TRUE,2026,NA,NA,NA,NA,NA,1,已购本体可免费获得完全版，厂商厚道,无,无法确定,none,mid,FALSE,"now get the Complete Edition for free, thank you CDPR!",短评，仅涉免费升级,A_好评,FALSE
+R087,positive,en,NA,TRUE,2024,NA,NA,NA,NA,NA,1,好到盗版后主动补票,无,无法确定,none,low,FALSE,game so good i had to buy it after pirating it,一句话短评，无维度细节,A_好评,FALSE
+R088,positive,en,NA,TRUE,2022,2,NA,1,NA,NA,2,久违的游戏热情，角色与故事带来强烈沉浸与情感共鸣，3美元含DLC极超值,无,希望有更多角色难忘、剧情能沉浸投入的作品,none,mid,FALSE,And then I play Witcher 3. And suddenly I can't wait to get myself home,与R085/R093/R100同文，疑似复制,A_好评,TRUE
+R089,positive,en,NA,TRUE,2015,2,NA,2,NA,0,1,开放世界非随机堆砌、剧情与选择影响深远、画面配乐与支线俱佳,多余启动器，次世代更新后同配置帧数减半,希望移除多余启动器并优化次世代版本性能,mid,high,FALSE,The performance with the 'next-gen' update is horrible. I have half the fps,推荐但性能/启动器给负分,A_好评,FALSE
+R090,positive,en,NA,TRUE,2022,2,NA,NA,NA,-1,1,剧情出色、玩法好,次世代更新对中低配PC不友好，可能无法运行或体验很差,需要为中低配提供性能选项或官方保留旧版本,mid,high,FALSE,there is a likely chance that the next gen update won't work for you,附回退1.32操作指引,A_好评,FALSE
+R091,positive,en,NA,TRUE,2026,NA,NA,NA,NA,NA,2,发售11年后仍有新DLC，最爱作品持续增值,无,无法确定,none,mid,FALSE,"DLC announced 11 years after release, my favourite game keeps getting better",短评，肯定持续更新,A_好评,FALSE
+R092,positive,en,NA,TRUE,2022,NA,NA,1,NA,NA,1,适合逃避现实放松，可在巫师世界自由漫游,无,无法确定,none,low,FALSE,If you want to escape reality and just relax en enjoy another world.,短评，偏氛围与解压,A_好评,FALSE
+R093,positive,en,NA,TRUE,2023,2,NA,1,NA,NA,2,久违的游戏热情，角色与故事带来强烈沉浸与情感共鸣，3美元含DLC极超值,无,希望有更多角色难忘、剧情能沉浸投入的作品,none,mid,FALSE,And then I play Witcher 3. And suddenly I can't wait to get myself home,与R085/R088/R100同文，疑似复制,A_好评,TRUE
+R094,positive,en,NA,TRUE,2017,NA,NA,NA,NA,NA,2,品质高到担心此后再无同类作品,无,无法确定,none,low,FALSE,I have a legit fear that there won't be any game like this anymore.,纯情感短评，无维度细节,A_好评,FALSE
+R095,positive,en,NA,TRUE,2023,NA,NA,NA,NA,NA,2,通关后劲极强，情感投入深,无,无法确定,none,low,FALSE,Beware: Witcher 3 post game depression is real.,玩笑式提醒，实为好评,A_好评,FALSE
+R096,positive,en,NA,TRUE,2022,NA,NA,NA,NA,NA,NA,无,无,无法确定,none,low,FALSE,coin for your witcher,纯引用台词，无评价内容,A_好评,FALSE
+R097,positive,en,NA,TRUE,2018,NA,NA,NA,NA,NA,2,28年游戏经历中最伟大作品，其他游戏无法相比,无,无法确定,none,mid,FALSE,this is the greatest game I have ever played and likely will ever play.,情感强烈，无具体维度,A_好评,FALSE
+R098,positive,en,NA,TRUE,2017,2,NA,2,NA,NA,2,艺术追求与叙事选择后果、生动开放世界与难忘人物，DLC与本体超值,无,无法确定,none,mid,FALSE,it made other modern games feel obsolete.,以唯一抱怨表达极高评价,A_好评,FALSE
+R099,positive,en,NA,TRUE,2020,1,NA,NA,NA,NA,2,120小时剧情丰富，通关后情感落差强烈,无,无法确定,none,mid,FALSE,when you finish a 120-hour story rich game.,以痛苦反衬剧情沉浸,A_好评,FALSE
+R100,positive,en,NA,TRUE,2023,2,NA,1,NA,NA,2,久违的游戏热情，角色与故事带来强烈沉浸与情感共鸣，3美元含DLC极超值,无,希望有更多角色难忘、剧情能沉浸投入的作品,none,mid,FALSE,And then I play Witcher 3. And suddenly I can't wait to get myself home,与R085/R088/R093同文，疑似复制,A_好评,TRUE
+R108,negative,en,NA,TRUE,2026,NA,NA,NA,NA,NA,-2,无,厂商营销失信：巫师4零实机演示，赛博朋克前科,需要厂商展示真实实机演示以重建信任,mid,mid,FALSE,at The Game Awards they showed ZERO gameplay for The Witcher 4,差评针对厂商与未发售新作,B_近期差评,FALSE
+R109,negative,en,NA,TRUE,2026,NA,NA,NA,NA,NA,-2,无,厂商封禁并过度审核新作讨论区,需要更开放的社区讨论与审核尺度,mid,mid,FALSE,already banning and over modderating their upcoming games discussion,针对社区管理而非游戏本体,B_近期差评,FALSE
+R110,negative,en,NA,TRUE,2026,NA,NA,NA,NA,-2,1,本身可能是最好的游戏,最新更新门不显示的BUG导致任务无法完成,需要修复最新更新中门不显示致任务无法完成的BUG,high,high,FALSE,breakable doors don't appear so making missions incompletable,因更新BUG明确放弃（hard pass）,B_近期差评,FALSE
+R111,negative,zh,206.3,FALSE,2022,NA,NA,NA,NA,-2,NA,无,游戏崩溃，正文为崩溃上报弹窗内容,需要修复游戏崩溃问题,mid,mid,FALSE,《巫师3》程序崩溃了。,以崩溃弹窗文本代替评价,A_差评,FALSE
+R112,negative,zh,306.2,FALSE,2026,NA,NA,NA,NA,-2,NA,无,更新后游戏进不去，需自行删steam_api64.dll才能启动,需要官方修复启动崩溃，不必玩家自行删文件,high,high,FALSE,把The Witcher 3\bin\x64_dx12 里的steam_api64.dll 删除就能进去了,给出具体可验证的启动崩溃解法,A_差评,FALSE
+R113,negative,zh,37.8,FALSE,2021,1,NA,NA,NA,NA,-2,故事深刻讲述种族冲突与歧视,靠巫师起家的CDPR却理解不到这一主题,无法确定,mid,low,FALSE,巫师整个故事都在讲述种族间的冲突与歧视，靠巫师起家的CDPR却理解不到,整条为引语，批评厂商虚伪,A_差评,FALSE
+R114,negative,zh,148.1,FALSE,2021,NA,NA,NA,NA,NA,-2,游戏本身是个好游戏,厂商歧视中国选手、处罚无证据且双标，处理傲慢,希望厂商公平对待中国玩家并公开处罚证据,high,high,FALSE,CDPR官方在这三件事情上的处理过程中对于中国玩家的歧视和不平等却可见一斑,列举昆特牌赛事三起事件，差评针对厂商,A_差评,FALSE
+R115,negative,zh,7.1,FALSE,2021,NA,NA,NA,NA,NA,-2,无,厂商连续不公对待中国选手、2077半成品BUG多，呼吁抵制,希望厂商公正调查申诉并公开依据,high,high,FALSE,我知道你没有作弊，但我就是扣了,长文陈述事件并主张抵制,A_差评,FALSE
+R116,negative,zh,54.6,FALSE,2021,NA,NA,NA,NA,NA,2,游戏极上瘾、一玩停不下来（反讽表达）,无,无法确定,none,low,TRUE,垃圾游戏，一玩就停不下来，女朋友都玩走了，现在我单身,反讽差评，实为好评,A_差评,FALSE
+R117,negative,zh,59.6,FALSE,2021,NA,NA,NA,NA,NA,0,游戏本身值96分，厂商努力再加12分,因厂商3.7%争议行为扣分，五星改一星,无法确定,mid,mid,TRUE,"不过cdpr的努力之中有3.7%的行为令人不齿,所以扣除总分的3.7%，即扣4分",戏仿3.7%扣分的反讽评分,A_差评,FALSE
+R118,negative,zh,212.9,FALSE,2018,0,-2,-1,-2,-1,1,剧情向优秀、瑕不掩瑜，值得二周目,打击感一般、难度与技能系统失衡后期割草、马匹与拾取判定差、群岛问号雷同,需要更平衡的难度与技能数值并减少雷同问号内容,mid,high,FALSE,总而言之，瑕不掩瑜，适合不特别注重战斗系统，喜欢剧情向的玩家。,差评但整体肯定，列出8条具体缺点,A_差评,FALSE
+R119,negative,zh,3.3,FALSE,2022,NA,NA,NA,NA,NA,-1,无,认为巫师3把CDPR抬到了本不属于它的高度,无法确定,mid,low,FALSE,巫师三将CDPR抬到了一个本不属于它的高度,一句话差评，针对厂商与名声,A_差评,FALSE
+R120,negative,zh,149.9,FALSE,2022,NA,NA,NA,NA,NA,-1,无,批评厂商涉政，未学到杰洛特的中立,无法确定,mid,low,FALSE,都没学到杰洛特的不涉政,含辱骂，针对厂商立场,A_差评,FALSE
+R121,negative,en,66.1,FALSE,2022,NA,NA,NA,NA,NA,-2,无,CDPR昆特牌运营不公对待中国选手，2077BUG多、公司失信,要求CDPR公正调查并公开处罚证据,high,mid,FALSE,抵制CDPR的游戏，让外国看看我们的团结,公司立场差评，几乎不涉游戏本体,A_差评,TRUE
+R122,negative,zh,237.7,FALSE,2022,NA,NA,NA,NA,NA,-2,无,CDPR对中国昆特牌选手封禁乌龙与扣分不公,希望公布处罚证据并恢复选手参赛资格,high,mid,FALSE,对于中国玩家的歧视和不平等却可见一斑,转载网络控诉文本，非游戏体验,A_差评,FALSE
+R123,negative,zh,82.3,FALSE,2020,NA,NA,NA,NA,NA,NA,反讽差评，实为劝人入手,无,无法确定,none,low,TRUE,辣鸡波兰蠢驴，连挣钱都不会（别看差评了赶紧入手吧）,反讽差评，实为推荐,A_差评,FALSE
+R124,negative,zh,165,FALSE,2021,NA,NA,NA,NA,NA,-2,无,CDPR昆特牌运营不公对待中国选手，2077BUG多、公司失信,要求CDPR公正调查并公开处罚证据,high,mid,FALSE,抵制CDPR的游戏，让外国看看我们的团结,与R121同文，公司立场差评,A_差评,TRUE
+R125,negative,zh,32,FALSE,2023,NA,NA,NA,NA,-2,NA,游戏本身没问题，此前高画质可稳60帧,次世代补丁优化差，帧数暴跌且无法回退,希望提供回退或关闭次世代补丁并优化性能,mid,high,FALSE,一进诺威格瑞帧数跟滑水一样疯狂往下掉，60都稳不了,负面集中于次世代补丁性能,A_差评,FALSE
+R126,negative,zh,41.4,FALSE,2021,NA,NA,NA,NA,NA,-1,无,指责CDPR伪装成好公司、伪装对中国玩家友好,无法确定,mid,low,TRUE,全世界最会伪装自己是好公司，最能伪装自己对中国玩家良好关系的公司——CDPR,整条为反讽式公司批评,A_差评,FALSE
+R127,negative,zh,547,FALSE,2022,NA,NA,NA,NA,NA,2,巫师三是我最爱的游戏,CDPR歧视中国玩家，令人彻底失望,无法确定,mid,low,FALSE,巫师三是我最爱的游戏，cdpr是我现在最讨厌的公司,爱游戏但恨公司,A_差评,FALSE
+R128,negative,zh,110.3,FALSE,2021,NA,NA,NA,NA,NA,-2,无,CN昆特牌选手球哥遭受不公正待遇,希望CDPR公开道歉并恢复球哥名誉,high,mid,FALSE,直到他们公开向球哥道歉并恢复球哥的名誉,因公司事件差评，与游戏本体无关,A_差评,FALSE
+R129,negative,zh,257.2,FALSE,2020,NA,NA,NA,NA,NA,2,游戏体验极佳，玩后其他游戏难以入眼,无,无法确定,none,low,TRUE,玩此游戏之后将会严重破坏其他游戏的游玩体验，因此极度不推荐！,反讽式差评，实为极高评价,A_差评,FALSE
+R130,negative,zh,30.1,FALSE,2021,-1,NA,NA,NA,NA,-1,无,指责公司双标、种族歧视、诬陷、画大饼,无法确定,mid,low,FALSE,双标，种族歧视，诬陷，画大饼，都不知道是怎么有脸做这款游戏的剧情的,顺带贬剧情，主体在公司,A_差评,FALSE
+R131,negative,zh,136.1,FALSE,2021,NA,NA,NA,NA,NA,2,太好玩，拉高阈值，性价比高,无,无法确定,none,low,TRUE,巫师3唯一的缺点就是太好玩了,反讽差评，实为推荐,A_差评,FALSE
+R132,negative,en,,TRUE,2022,NA,NA,NA,NA,-1,NA,无,更新加入启动器且在Steam Deck上崩溃,希望移除启动器并修复Deck崩溃,mid,high,FALSE,Newest update added a launcher and crashes on Steam Deck.,极简技术抱怨，无游戏内容,A_差评,FALSE
+R133,negative,en,,TRUE,2023,NA,NA,NA,NA,-2,-2,无,移除HBAO+、光追性能差且卡顿，疑为推销新显卡,希望保留原光照技术并改善光追性能,high,high,FALSE,removed a well established and efficient lighting technology from the game,技术细节充分，指向反消费者,A_差评,FALSE
+R134,negative,en,,TRUE,2020,1,-1,NA,NA,NA,-1,做工精良，以剧情为先,战斗笨拙、本人觉得不好玩,购买前想了解游戏以剧情为主、战斗薄弱,mid,mid,FALSE,clunky combat was definitely an after thought in the development process,否定个人趣味而非作品品质,A_差评,FALSE
+R135,negative,en,,TRUE,2026,NA,NA,NA,NA,-2,-1,画面看起来不错,更新导致加载卡死、音效BUG、手柄失效、帧率不稳,希望停止破坏性更新并修复Deck性能与手柄,high,high,FALSE,"Constantly freezes on loading screens, audio bugs out in cutscenes",更新后近乎不可玩,A_差评,FALSE
+R136,negative,en,,TRUE,2018,-1,NA,NA,NA,-1,-2,前两小时体验令人兴奋,枯燥、缺乏代入感、配乐重复,希望增强代入感与配乐多样性,mid,mid,FALSE,I feel your just a passanger to the main character,个人口味不合，非硬伤,A_差评,FALSE
+R137,negative,en,,TRUE,2026,NA,NA,NA,NA,-2,-1,无,启动器广告遥测、配置被清、崩溃与存档被删、旧版无法启动,希望可跳过启动器并保留存档、能正常回退旧版,high,high,FALSE,Remaster DELETED MY WHOLE library of save backups accumulated over months.,技术灾难级更新,A_差评,FALSE
+R138,negative,en,,TRUE,2022,NA,NA,NA,NA,-2,-1,无,画面BUG、色彩不统一、帧数暴跌、加入遥测,希望移除遥测并修复画面与性能,mid,high,TRUE,"Bravo, CD Projekt Red, masters of enshittification.",结尾反讽，实为强烈不满,A_差评,FALSE
+R139,negative,en,,TRUE,2026,NA,NA,NA,NA,-1,NA,贴图与细节大幅提升,美术风格丢失油画质感，角色模型像打了MOD,希望保留原版美术风格或提供回退旧版,mid,high,FALSE,Original has an oil painting like texture to it,批评重制版美术方向，建议回退,A_差评,FALSE
+R140,negative,en,,TRUE,2026,NA,NA,NA,NA,-2,1,游戏本身是最爱，4K下性能流畅,重制版画面严重异常，怎么调都没用（疑AMD问题）,希望修复AMD下的画面渲染问题,mid,high,FALSE,"Grass is black, colours are flashing, shadows look bad.",画面全面劣化，疑AMD专属,A_差评,FALSE
+R141,negative,zh,6.3,FALSE,2026,NA,NA,NA,NA,-2,NA,无,与输入法冲突，全屏下按键即弹出输入法，无法正常游玩,修复全屏下的输入法冲突或提供可用的全屏输入方案,high,high,FALSE,全屏玩，一按键就跳出输入法，根本没法玩,技术硬伤，直接阻断游玩,B_近期差评,FALSE
+R142,negative,zh,61.8,FALSE,2026,-1,NA,NA,-1,-2,1,便宜、量大管饱,BUG 致支线卡死无法完成、BOSS 刷在任务区外、战利品刷新异常；长支线引导缺失,任务引导应更明确，并修复卡死与刷怪位置异常,high,high,FALSE,如果玩家误触发了后续是没有任何引导的,价格便宜但仍因任务卡关想卸载,B_近期差评,FALSE
+R143,negative,zh,43.2,FALSE,2026,NA,NA,NA,NA,-2,-1,无,重制后黑屏、不兼容、BUG 多,修复重制版黑屏与兼容性问题,high,mid,FALSE,重制还不如不重制！各种垃圾bug，开始各种黑屏,笼统差评，无复现步骤,B_近期差评,FALSE
+R144,negative,zh,30.1,FALSE,2026,NA,-1,NA,NA,NA,-1,无,希望支持第一人称视角；对发行方不信任,提供第一人称视角选项,low,low,FALSE,感觉他这个视角要是弄成第一视角就好了,未购买，属预期与立场判断,B_近期差评,FALSE
+R145,negative,zh,12.9,FALSE,2026,NA,NA,NA,NA,-2,1,游戏本身很好玩,存档失败且无官方解法，需自行搜索,修复存档失败并提高存档可靠性,mid,high,FALSE,提示存档失败，上网搜了不少方法,技术故障导致体验中断,B_近期差评,FALSE
+R146,negative,zh,23.9,FALSE,2026,NA,NA,NA,NA,-2,-1,无,重制版进入即闪退,修复闪退，尤其 3060 等中端显卡兼容性,high,high,FALSE,进去就闪退进去就闪退，我显卡虽然是3060,具体硬件与现象，可信度高,B_近期差评,FALSE
+R147,negative,zh,60.6,FALSE,2026,-2,-2,-1,1,1,NA,重制后画质提升、法印战斗新颖、昆特牌好玩,剧情俗套冗长、战斗与锁敌糟糕、支线与骑乘系统问题多,改善锁敌与骑乘手感，提升支线设计质量,high,high,FALSE,永远狗屎一样的骑乘系统，总是莫名卡在奇怪的地方骑不动,优缺点并列仍判不推荐,B_近期差评,FALSE
+R148,negative,zh,206.3,FALSE,2022,NA,NA,NA,NA,-1,NA,无,游戏崩溃,修复崩溃问题,low,low,FALSE,《巫师3》程序崩溃了。,内容为崩溃提示文本，几乎无观点,A_差评,FALSE
+R149,negative,zh,306.2,FALSE,2026,NA,NA,NA,NA,-2,NA,无,重制版无法进入，需自行删除 dll 才能启动,官方修复启动崩溃并给出兼容指引,high,high,FALSE,重置了个滚木游戏都进不去,提供具体修复路径，可信度高,A_差评,FALSE
